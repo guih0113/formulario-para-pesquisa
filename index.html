@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <title>Sistema de Pesquisa - Chamados Técnicos</title>
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <h1 id="headerTitle">Sistema de Pesquisa</h1>
+      <p id="headerSubtitle">Pesquisa sobre Sistema de Chamados Técnicos</p>
+    </div>
+
+    <div class="content">
+      <div id="dashboard" class="dashboard">
+        <div class="card" data-profile="gestor">
+          <div class="card-icon">👨‍💼</div>
+          <h3>Gestor</h3>
+          <p>Coordenação / Administração</p>
+        </div>
+        <div class="card" data-profile="tecnico">
+          <div class="card-icon">🧑‍🔧</div>
+          <h3>Técnico</h3>
+          <p>Técnico de Informática</p>
+        </div>
+        <div class="card" data-profile="usuario">
+          <div class="card-icon">👩‍🏫</div>
+          <h3>Usuário</h3>
+          <p>Professor</p>
+        </div>
+      </div>
+
+      <form id="gestorForm" class="question-form">
+        <div class="question-block">
+          <h3>Você considera importante a implementação de um sistema para registrar chamados técnicos de forma digital?
+          </h3>
+          <div class="radio-group">
+            <div class="radio-option">
+              <input type="radio" id="g1_sim" name="q1" value="sim">
+              <label for="g1_sim">Sim</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" id="g1_nao" name="q1" value="nao">
+              <label for="g1_nao">Não</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" id="g1_parcial" name="q1" value="parcial">
+              <label for="g1_parcial">Parcialmente</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>Quais benefícios você espera obter com o uso desse sistema?</h3>
+          <div class="checkbox-group">
+            <div class="checkbox-option">
+              <input type="checkbox" id="g2_agilidade" name="q2" value="agilidade">
+              <label for="g2_agilidade">Agilidade no atendimento</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="g2_controle" name="q2" value="controle">
+              <label for="g2_controle">Controle dos chamados</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="g2_historico" name="q2" value="historico">
+              <label for="g2_historico">Histórico de manutenção</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="g2_reducao" name="q2" value="reducao">
+              <label for="g2_reducao">Redução de tempo ocioso</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="g2_outros" name="q2" value="outros">
+              <label for="g2_outros">Outros</label>
+            </div>
+            <input type="text" id="g2_outros_text" placeholder="Especifique outros benefícios..." class="hidden">
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>Você acredita que o sistema deve gerar relatórios automáticos (tempo de resposta, frequência de falhas,
+            etc.)?</h3>
+          <div class="radio-group">
+            <div class="radio-option">
+              <input type="radio" id="g3_sim" name="q3" value="sim">
+              <label for="g3_sim">Sim</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" id="g3_nao" name="q3" value="nao">
+              <label for="g3_nao">Não</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>Qual seria o principal indicador que você gostaria de acompanhar?</h3>
+          <div class="checkbox-group">
+            <div class="checkbox-option">
+              <input type="checkbox" id="g4_tempo" name="q4" value="tempo">
+              <label for="g4_tempo">Tempo médio de resolução</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="g4_quantidade" name="q4" value="quantidade">
+              <label for="g4_quantidade">Quantidade de chamados por setor</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="g4_tipos" name="q4" value="tipos">
+              <label for="g4_tipos">Tipos de problemas mais frequentes</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="g4_eficiencia" name="q4" value="eficiencia">
+              <label for="g4_eficiencia">Eficiência dos técnicos</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="g4_outro" name="q4" value="outro">
+              <label for="g4_outro">Outro</label>
+            </div>
+            <input type="text" id="g4_outro_text" placeholder="Especifique outro indicador..." class="hidden">
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>Em sua opinião, qual o maior desafio na implementação desse sistema?</h3>
+          <div class="checkbox-group">
+            <div class="checkbox-option">
+              <input type="checkbox" id="g5_resistencia" name="q5" value="resistencia">
+              <label for="g5_resistencia">Resistência ao uso</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="g5_treinamento" name="q5" value="treinamento">
+              <label for="g5_treinamento">Falta de treinamento</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="g5_integracao" name="q5" value="integracao">
+              <label for="g5_integracao">Falta de integração com outros sistemas</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="g5_custos" name="q5" value="custos">
+              <label for="g5_custos">Custos de manutenção</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="g5_outro" name="q5" value="outro">
+              <label for="g5_outro">Outro</label>
+            </div>
+            <input type="text" id="g5_outro_text" placeholder="Especifique outro desafio..." class="hidden">
+          </div>
+        </div>
+
+        <div class="button-group">
+          <button type="button" class="btn btn-secondary" data-action="back">Voltar</button>
+          <button type="button" class="btn btn-primary" data-action="submit" data-form="gestor">Enviar
+            Respostas</button>
+        </div>
+      </form>
+
+      <form id="tecnicoForm" class="question-form">
+        <div class="question-block">
+          <h3>Você acha que um sistema de chamados ajudaria a organizar melhor as solicitações de suporte?</h3>
+          <div class="radio-group">
+            <div class="radio-option">
+              <input type="radio" id="t1_sim" name="t1" value="sim">
+              <label for="t1_sim">Sim</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" id="t1_nao" name="t1" value="nao">
+              <label for="t1_nao">Não</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" id="t1_talvez" name="t1" value="talvez">
+              <label for="t1_talvez">Talvez</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>Atualmente, como você recebe as solicitações de suporte?</h3>
+          <div class="checkbox-group">
+            <div class="checkbox-option">
+              <input type="checkbox" id="t2_verbal" name="t2" value="verbal">
+              <label for="t2_verbal">Verbalmente</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="t2_whats" name="t2" value="whats">
+              <label for="t2_whats">WhatsApp / E-mail</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="t2_planilha" name="t2" value="planilha">
+              <label for="t2_planilha">Planilha / formulário</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="t2_outro" name="t2" value="outro">
+              <label for="t2_outro">Outro</label>
+            </div>
+            <input type="text" id="t2_outro_text" placeholder="Especifique outro método..." class="hidden">
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>Quais recursos seriam mais úteis para o seu trabalho?</h3>
+          <div class="checkbox-group">
+            <div class="checkbox-option">
+              <input type="checkbox" id="t3_prioridade" name="t3" value="prioridade">
+              <label for="t3_prioridade">Prioridade de chamados</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="t3_historico" name="t3" value="historico">
+              <label for="t3_historico">Histórico de atendimentos</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="t3_notificacao" name="t3" value="notificacao">
+              <label for="t3_notificacao">Notificação de novos chamados</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="t3_chat" name="t3" value="chat">
+              <label for="t3_chat">Chat interno com o professor</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="t3_upload" name="t3" value="upload">
+              <label for="t3_upload">Upload de fotos / prints do erro</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>Você acredita que o sistema deve registrar o tempo de início e fim de cada atendimento?</h3>
+          <div class="radio-group">
+            <div class="radio-option">
+              <input type="radio" id="t4_sim" name="t4" value="sim">
+              <label for="t4_sim">Sim</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" id="t4_nao" name="t4" value="nao">
+              <label for="t4_nao">Não</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>Quais melhorias o sistema deveria trazer para facilitar seu dia a dia?</h3>
+          <textarea id="t5_melhorias"
+            placeholder="Descreva as melhorias que você gostaria de ver no sistema..."></textarea>
+        </div>
+
+        <div class="button-group">
+          <button type="button" class="btn btn-secondary" data-action="back">Voltar</button>
+          <button type="button" class="btn btn-primary" data-action="submit" data-form="tecnico">Enviar
+            Respostas</button>
+        </div>
+      </form>
+
+      <form id="usuarioForm" class="question-form">
+        <div class="question-block">
+          <h3>Você sente dificuldade em solicitar ajuda quando o computador apresenta problemas?</h3>
+          <div class="radio-group">
+            <div class="radio-option">
+              <input type="radio" id="u1_sim" name="u1" value="sim">
+              <label for="u1_sim">Sim</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" id="u1_nao" name="u1" value="nao">
+              <label for="u1_nao">Não</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" id="u1_as_vezes" name="u1" value="as_vezes">
+              <label for="u1_as_vezes">Às vezes</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>Como você costuma pedir suporte atualmente?</h3>
+          <div class="checkbox-group">
+            <div class="checkbox-option">
+              <input type="checkbox" id="u2_pessoal" name="u2" value="pessoal">
+              <label for="u2_pessoal">Pessoalmente</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="u2_whats" name="u2" value="whats">
+              <label for="u2_whats">WhatsApp / E-mail</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="u2_outro" name="u2" value="outro">
+              <label for="u2_outro">Outro</label>
+            </div>
+            <input type="text" id="u2_outro_text" placeholder="Especifique outro método..." class="hidden">
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>O que você acha da ideia de um sistema simples onde possa clicar em um botão e abrir um chamado
+            automaticamente?</h3>
+          <div class="radio-group">
+            <div class="radio-option">
+              <input type="radio" id="u3_excelente" name="u3" value="excelente">
+              <label for="u3_excelente">Excelente</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" id="u3_boa" name="u3" value="boa">
+              <label for="u3_boa">Boa</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" id="u3_indiferente" name="u3" value="indiferente">
+              <label for="u3_indiferente">Indiferente</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" id="u3_ruim" name="u3" value="ruim">
+              <label for="u3_ruim">Ruim</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>Quais informações você acha importante incluir no chamado?</h3>
+          <div class="checkbox-group">
+            <div class="checkbox-option">
+              <input type="checkbox" id="u4_tipo" name="u4" value="tipo">
+              <label for="u4_tipo">Tipo de problema</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="u4_sala" name="u4" value="sala">
+              <label for="u4_sala">Sala / computador</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="u4_descricao" name="u4" value="descricao">
+              <label for="u4_descricao">Descrição breve</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="u4_urgencia" name="u4" value="urgencia">
+              <label for="u4_urgencia">Urgência</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="u4_foto" name="u4" value="foto">
+              <label for="u4_foto">Foto do erro</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>Você teria facilidade em usar esse sistema?</h3>
+          <div class="radio-group">
+            <div class="radio-option">
+              <input type="radio" id="u5_sim" name="u5" value="sim">
+              <label for="u5_sim">Sim</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" id="u5_nao" name="u5" value="nao">
+              <label for="u5_nao">Não</label>
+            </div>
+            <div class="radio-option">
+              <input type="radio" id="u5_talvez" name="u5" value="talvez">
+              <label for="u5_talvez">Talvez (precisaria de instruções)</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>O que te motivaria a realmente usar o sistema em vez de pedir ajuda pessoalmente?</h3>
+          <div class="checkbox-group">
+            <div class="checkbox-option">
+              <input type="checkbox" id="u6_rapidez" name="u6" value="rapidez">
+              <label for="u6_rapidez">Rapidez no atendimento</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="u6_facilidade" name="u6" value="facilidade">
+              <label for="u6_facilidade">Facilidade de uso</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="u6_garantia" name="u6" value="garantia">
+              <label for="u6_garantia">Garantia de que o problema será resolvido</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="u6_confirmacao" name="u6" value="confirmacao">
+              <label for="u6_confirmacao">Confirmação de acompanhamento do chamado</label>
+            </div>
+            <div class="checkbox-option">
+              <input type="checkbox" id="u6_outro" name="u6" value="outro">
+              <label for="u6_outro">Outro</label>
+            </div>
+            <input type="text" id="u6_outro_text" placeholder="Especifique outro motivo..." class="hidden">
+          </div>
+        </div>
+
+        <div class="button-group">
+          <button type="button" class="btn btn-secondary" data-action="back">Voltar</button>
+          <button type="button" class="btn btn-primary" data-action="submit" data-form="usuario">Enviar
+            Respostas</button>
+        </div>
+      </form>
+
+      <div id="successMessage" class="success-message">
+        <div class="success-icon">✓</div>
+        <h2>Respostas Enviadas com Sucesso!</h2>
+        <p>Agradecemos sua participação na pesquisa.</p>
+        <button class="btn btn-primary" data-action="reset">Fazer Nova Pesquisa</button>
+      </div>
+    </div>
+  </div>
+</body>
